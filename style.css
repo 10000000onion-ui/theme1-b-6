@@ -15,8 +15,13 @@ body {
 }
 
 h1 {
-  font-size: 22px;
-  font-weight: 500;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+/* タイトル下の説明文（タイトルとの余白を小さめに） */
+.lead {
   margin: 0 0 20px;
 }
 
@@ -136,6 +141,15 @@ input:focus, textarea:focus {
   align-items: center;
 }
 
+/* 追加ボタンを右寄せにする */
+.form-row-end { justify-content: flex-end; }
+
+/* いいねボタンと削除ボタンの間に余白を入れる */
+.memo-actions {
+  display: flex;
+  gap: 8px;
+}
+
 button {
   font-family: inherit;
   cursor: pointer;
@@ -183,8 +197,10 @@ button {
 .err {
   font-size: 13px;
   color: #a32d2d;
-  min-height: 18px;
 }
+
+/* エラーが無いときは場所を取らない */
+.err:empty { display: none; }
 
 /* 長い文章・URLが枠からはみ出さないようにする */
 .memo-title {

@@ -136,6 +136,7 @@ function render() {
     });
 
     const actions = document.createElement('div');
+    actions.className = 'memo-actions';
     actions.appendChild(like);
     actions.appendChild(del);
 
