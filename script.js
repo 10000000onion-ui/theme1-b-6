@@ -156,8 +156,17 @@ $('add').addEventListener('click', () => {
   const title = $('title').value.trim();
   const body = $('body').value.trim();
 
+  // 足りないものによって表示する文字を変える
+  if (!title && !body) {
+    $('err').textContent = 'タイトルと内容を入力してね';
+    return;
+  }
   if (!title) {
     $('err').textContent = 'タイトルを入力してね';
+    return;
+  }
+  if (!body) {
+    $('err').textContent = '内容を入力してね';
     return;
   }
 
@@ -179,6 +188,7 @@ $('add').addEventListener('click', () => {
 });
 
 $('title').addEventListener('input', () => { $('err').textContent = ''; });
+$('body').addEventListener('input', () => { $('err').textContent = ''; });
 $('search').addEventListener('input', render);
 
 render();
