@@ -196,7 +196,7 @@ button {
 
 .err {
   font-size: 13px;
-  color: #a32d2d;
+  color: #e00000; /* はっきりした赤色 */
 }
 
 /* エラーが無いときは場所を取らない */
